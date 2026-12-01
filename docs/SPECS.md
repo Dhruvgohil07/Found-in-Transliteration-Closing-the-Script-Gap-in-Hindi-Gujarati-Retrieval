@@ -66,6 +66,7 @@ This project **reproduces that script gap** and **builds and compares methods th
 ## 4. Repository Structure
 
 ```
+README.md             GitHub project overview, results and demo quick start
 data/                 raw + processed corpora, queries, qrels (git-ignored)
   raw/
   processed/

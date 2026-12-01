@@ -35,6 +35,7 @@ Make the results easy to see (a live search demo) and easy to follow (a clear re
 - *Report build:* LaTeX in `docs/report/`, compiled on Overleaf (no local TeX installation).
 
 ## Outputs
+- Root `README.md` (GitHub overview, baseline comparisons, and links to the demo and reproducibility guides)
 - `app/` (demo) with a short README on how to launch it
 - `docs/report/` (report source + PDF)
 

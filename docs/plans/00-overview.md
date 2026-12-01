@@ -19,6 +19,7 @@ Each phase builds on the outputs of the previous one (data → query sets → ba
 
 ## Where documents go (`docs/`)
 ```
+README.md         GitHub project overview, results and demo quick start
 docs/
   SPECS.md          full project specification (tech stack, data, methods, evaluation)
   progress.md       where the project stands (updated at the end of every task)
