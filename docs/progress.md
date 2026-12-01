@@ -322,6 +322,9 @@
   `scripts/check_report_numbers.py` (137 traced, p-values recomputed); `compare_languages.py` writes a
   LaTeX table; 2 tests (250 in total)
 
+- [x] GitHub README drafted and added at the repository root, with headline results, demo setup,
+  and links to the detailed methods and reproduction guides.
+
 ## In progress
 - (none)
 
